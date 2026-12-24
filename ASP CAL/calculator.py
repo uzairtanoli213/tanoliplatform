@@ -1,5 +1,5 @@
-first = 2330
-second = 225
+first = 10
+second = 5
 
 print(f"Sum: {first + second}")
 print(f"Difference: {first - second}")

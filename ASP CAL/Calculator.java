@@ -1,6 +1,6 @@
 public class Calculator {
     public static void main(String[] args) {
-        int first = 230;
+        int first = 10;
         int second = 5;
 
         System.out.println("Sum: " + (first + second));
