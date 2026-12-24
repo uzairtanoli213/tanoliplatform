@@ -1,5 +1,5 @@
-const first: number = 10;
-const second: number = 5;
+const first: number = 130;
+const second: number = 225;
 
 console.log(`Sum: ${first + second}`);
 console.log(`Difference: ${first - second}`);
