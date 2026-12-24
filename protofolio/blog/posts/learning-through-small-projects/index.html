@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="A sample article about learning software development through small finished projects.">
+  <title>Learning Through Small Projects | Tanoli Worker</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="../../../script.js"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <link rel="stylesheet" href="../../../style.css">
+</head>
+<body class="text-slate-100 font-sans antialiased">
+  <header class="fixed inset-x-0 top-0 z-50 glass-nav border-b border-slate-800/80">
+    <div class="mx-auto flex h-[76px] max-w-7xl items-center justify-between px-5 sm:px-7">
+      <a href="../../../index.html" class="text-lg font-extrabold tracking-[.12em] gradient-text">TANOLI WORKER<span class="text-indigo-400">.</span></a>
+      <nav class="hidden items-center gap-6 text-sm font-medium text-slate-300 md:flex">
+        <a class="transition hover:text-indigo-300" href="../../../index.html">Home</a>
+        <a class="transition hover:text-indigo-300" href="../../index.html">Blog</a>
+        <a class="transition hover:text-indigo-300" href="../../../case-studies/index.html">Case Studies</a>
+        <a class="transition hover:text-indigo-300" href="../../../index.html#contact">Contact</a>
+      </nav>
+      <button id="menu-btn" class="rounded-lg p-2 text-slate-300 hover:bg-slate-800 md:hidden" aria-label="Open navigation" aria-expanded="false">
+        <i data-lucide="menu" class="h-6 w-6"></i>
+      </button>
+    </div>
+    <nav id="mobile-menu" class="hidden border-t border-slate-800 bg-[#0b0f19] px-6 py-4 md:hidden">
+      <div class="flex flex-col gap-4 text-sm text-slate-300">
+        <a href="../../../index.html">Home</a><a href="../../index.html">Blog</a><a href="../../../case-studies/index.html">Case Studies</a><a href="../../../index.html#contact">Contact</a>
+      </div>
+    </nav>
+  </header>
+
+  <main class="min-h-screen px-6 pb-20 pt-32">
+    <article class="mx-auto max-w-3xl">
+      <a class="inline-flex items-center gap-2 text-sm font-semibold text-indigo-300 hover:text-indigo-200" href="../../index.html"><i data-lucide="arrow-left" class="h-4 w-4"></i> All blog posts</a>
+      <header class="mt-8 reveal">
+        <p class="text-xs font-bold uppercase tracking-[.25em] text-cyan-300">Sample article · Learning</p>
+        <h1 class="mt-4 text-4xl font-extrabold leading-tight text-white sm:text-5xl">Learning by Finishing Small Projects</h1>
+        <p class="mt-5 text-sm text-slate-500">A sample draft · Replace with your own publication date</p>
+      </header>
+      <div class="mt-10 space-y-6 text-base leading-8 text-slate-300">
+        <p>It is easy to collect tutorials and ideas without completing a project. A small finished build gives you a chance to practice the full loop: decide what to make, implement it, test it, and explain what you learned.</p>
+        <h2 class="pt-4 text-2xl font-bold text-white">Choose a narrow goal</h2>
+        <p>Pick one useful outcome that can be described in a sentence. For example, make a page that presents a project clearly or build a calculator that handles a few defined inputs. Save extra features for a later version.</p>
+        <h2 class="pt-4 text-2xl font-bold text-white">Work in visible steps</h2>
+        <p>First make the basic page work. Then improve its layout, test it on a small screen, and check its links and error cases. Small checkpoints make it easier to notice what is complete and what still needs attention.</p>
+        <h2 class="pt-4 text-2xl font-bold text-white">Write down the lessons</h2>
+        <p>After finishing, note one decision that worked, one issue you solved, and one thing you would change next time. Those notes can become the outline for a useful project write-up.</p>
+      </div>
+      <div class="mt-12 rounded-2xl border border-slate-800 bg-cardBg p-6">
+        <p class="font-semibold text-white">A simple project checklist</p>
+        <ul class="mt-3 list-disc space-y-2 pl-5 text-sm leading-7 text-slate-400">
+          <li>Describe the goal in one sentence.</li>
+          <li>Build the smallest working version.</li>
+          <li>Test the main interactions and edge cases.</li>
+          <li>Record what you learned and what comes next.</li>
+        </ul>
+      </div>
+    </article>
+  </main>
+
+  <footer class="border-t border-slate-900 bg-[#080c14] py-7">
+    <div class="mx-auto flex max-w-7xl flex-col items-center justify-between gap-3 px-6 text-center text-xs text-slate-500 sm:flex-row sm:text-left">
+      <p>© <span id="year"></span> Tanoli Worker. Built with curiosity and code.</p>
+      <a class="hover:text-indigo-300" href="../../../index.html">Back to portfolio</a>
+    </div>
+  </footer>
+</body>
+</html>

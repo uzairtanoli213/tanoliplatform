@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="A sample note about organizing a static portfolio with HTML, CSS, and JavaScript.">
+  <title>Building a Static Portfolio | Tanoli Worker</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="../../../script.js"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <link rel="stylesheet" href="../../../style.css">
+</head>
+<body class="text-slate-100 font-sans antialiased">
+  <header class="fixed inset-x-0 top-0 z-50 glass-nav border-b border-slate-800/80">
+    <div class="mx-auto flex h-[76px] max-w-7xl items-center justify-between px-5 sm:px-7">
+      <a href="../../../index.html" class="text-lg font-extrabold tracking-[.12em] gradient-text">TANOLI WORKER<span class="text-indigo-400">.</span></a>
+      <nav class="hidden items-center gap-6 text-sm font-medium text-slate-300 md:flex">
+        <a class="transition hover:text-indigo-300" href="../../../index.html">Home</a>
+        <a class="transition hover:text-indigo-300" href="../../index.html">Blog</a>
+        <a class="transition hover:text-indigo-300" href="../../../case-studies/index.html">Case Studies</a>
+        <a class="transition hover:text-indigo-300" href="../../../index.html#contact">Contact</a>
+      </nav>
+      <button id="menu-btn" class="rounded-lg p-2 text-slate-300 hover:bg-slate-800 md:hidden" aria-label="Open navigation" aria-expanded="false">
+        <i data-lucide="menu" class="h-6 w-6"></i>
+      </button>
+    </div>
+    <nav id="mobile-menu" class="hidden border-t border-slate-800 bg-[#0b0f19] px-6 py-4 md:hidden">
+      <div class="flex flex-col gap-4 text-sm text-slate-300">
+        <a href="../../../index.html">Home</a><a href="../../index.html">Blog</a><a href="../../../case-studies/index.html">Case Studies</a><a href="../../../index.html#contact">Contact</a>
+      </div>
+    </nav>
+  </header>
+
+  <main class="min-h-screen px-6 pb-20 pt-32">
+    <article class="mx-auto max-w-3xl">
+      <a class="inline-flex items-center gap-2 text-sm font-semibold text-indigo-300 hover:text-indigo-200" href="../../index.html"><i data-lucide="arrow-left" class="h-4 w-4"></i> All blog posts</a>
+      <header class="mt-8 reveal">
+        <p class="text-xs font-bold uppercase tracking-[.25em] text-indigo-400">Sample article · Web development</p>
+        <h1 class="mt-4 text-4xl font-extrabold leading-tight text-white sm:text-5xl">Building a Portfolio with Plain HTML, CSS, and JavaScript</h1>
+        <p class="mt-5 text-sm text-slate-500">A sample draft · Replace with your own publication date</p>
+      </header>
+      <div class="mt-10 space-y-6 text-base leading-8 text-slate-300">
+        <p>A personal portfolio does not need a complicated stack to be useful. For a small site, separate HTML pages can make each section clear while keeping the project easy to understand and host.</p>
+        <h2 class="pt-4 text-2xl font-bold text-white">Start with the pages</h2>
+        <p>Keep the homepage focused on an introduction and selected work. Give writing its own index, then create one page per post. Do the same for case studies so each project can explain its goal, process, and results in more detail.</p>
+        <h2 class="pt-4 text-2xl font-bold text-white">Share the common files</h2>
+        <p>A shared stylesheet keeps the pages visually consistent. A shared script can handle the mobile menu, icons, and small interactions. For each nested page, remember to adjust the relative paths to those shared files.</p>
+        <h2 class="pt-4 text-2xl font-bold text-white">Keep each page honest and useful</h2>
+        <p>Use real screenshots and outcomes when available. If a page is only a concept or a draft, label it clearly. A concise explanation of what you built and learned is more helpful than unsupported claims.</p>
+      </div>
+      <div class="mt-12 rounded-2xl border border-slate-800 bg-cardBg p-6">
+        <p class="font-semibold text-white">Your turn</p>
+        <p class="mt-2 text-sm leading-7 text-slate-400">Replace this sample with a real story: what you wanted to make, one challenge you faced, how you solved it, and what you would improve next.</p>
+      </div>
+    </article>
+  </main>
+
+  <footer class="border-t border-slate-900 bg-[#080c14] py-7">
+    <div class="mx-auto flex max-w-7xl flex-col items-center justify-between gap-3 px-6 text-center text-xs text-slate-500 sm:flex-row sm:text-left">
+      <p>© <span id="year"></span> Tanoli Worker. Built with curiosity and code.</p>
+      <a class="hover:text-indigo-300" href="../../../index.html">Back to portfolio</a>
+    </div>
+  </footer>
+</body>
+</html>

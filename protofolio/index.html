@@ -1,1 +1,236 @@
-git tanoli
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#0b0f19">
+  <meta name="description" content="Tanoli Worker — developer building practical web applications, AI-powered tools, and digital products.">
+  <title>Tanoli Worker | Developer & Digital Builder</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="script.js"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="text-slate-100 font-sans antialiased">
+  <header class="fixed inset-x-0 top-0 z-50 glass-nav border-b border-slate-800/80">
+    <div class="mx-auto flex h-[76px] max-w-7xl items-center justify-between px-5 sm:px-7">
+      <a href="#home" class="text-lg font-extrabold tracking-[.12em] gradient-text">TANOLI WORKER<span class="text-indigo-400">.</span></a>
+      <nav class="hidden items-center gap-5 text-sm font-medium text-slate-300 lg:flex">
+        <a class="hover:text-indigo-300 transition" href="#about">About</a>
+        <a class="hover:text-indigo-300 transition" href="#skills">Skills</a>
+        <a class="hover:text-indigo-300 transition" href="#projects">Projects</a>
+        <a class="hover:text-indigo-300 transition" href="blog/index.html">Blog</a>
+        <a class="hover:text-indigo-300 transition" href="case-studies/index.html">Case Studies</a>
+        <a class="hover:text-indigo-300 transition" href="#learning">Currently Learning</a>
+        <a class="hover:text-indigo-300 transition" href="#contact">Contact</a>
+      </nav>
+      <a href="#contact" class="hidden rounded-xl bg-indigo-600 px-5 py-2.5 text-sm font-semibold text-white shadow-lg shadow-indigo-600/20 transition hover:bg-indigo-500 lg:inline-flex">Let's Connect</a>
+      <button id="menu-btn" class="rounded-lg p-2 text-slate-300 hover:bg-slate-800 lg:hidden" aria-label="Open navigation" aria-expanded="false">
+        <i data-lucide="menu" class="h-6 w-6"></i>
+      </button>
+    </div>
+    <nav id="mobile-menu" class="hidden border-t border-slate-800 bg-[#0b0f19] px-6 py-4 lg:hidden">
+      <div class="flex flex-col gap-4 text-sm text-slate-300">
+        <a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="blog/index.html">Blog</a><a href="case-studies/index.html">Case Studies</a><a href="#learning">Currently Learning</a><a href="#contact">Contact</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section id="home" class="relative flex min-h-screen items-center overflow-hidden pt-24">
+      <div class="grid-bg pointer-events-none absolute inset-0"></div>
+      <div class="hero-glow pointer-events-none absolute left-1/2 top-1/3 h-[620px] w-[620px] -translate-x-1/2 -translate-y-1/2"></div>
+      <div class="pointer-events-none absolute -right-40 top-1/3 h-96 w-96 rounded-full bg-cyan-500/10 blur-3xl"></div>
+      <div class="relative z-10 mx-auto w-full max-w-6xl px-6 py-20 text-center">
+        <div class="mb-7 inline-flex items-center gap-2 rounded-full border border-indigo-400/20 bg-indigo-400/10 px-4 py-2 text-xs font-semibold tracking-wide text-indigo-200 sm:text-sm">
+          <span class="h-2 w-2 rounded-full bg-emerald-400"></span>
+          Building projects. Learning by doing.
+        </div>
+        <p class="mb-4 text-sm font-semibold uppercase tracking-[.28em] text-slate-400">Developer · Digital Builder · Learner</p>
+        <h1 class="mx-auto max-w-5xl text-5xl font-extrabold leading-[1.08] tracking-tight text-white sm:text-6xl lg:text-7xl">
+          Turning ideas into<br><span class="gradient-text">useful digital products.</span>
+        </h1>
+        <p class="mx-auto mt-7 max-w-2xl text-base leading-8 text-slate-400 sm:text-lg">
+          I'm <strong class="font-semibold text-slate-200">Tanoli Worker</strong>, a student developer from Mansehra, Pakistan. I build websites, experiment with AI-powered applications, and develop practical software projects.
+        </p>
+        <div class="mt-10 flex flex-col justify-center gap-4 sm:flex-row">
+          <a href="#projects" class="inline-flex items-center justify-center gap-2 rounded-xl bg-indigo-600 px-7 py-4 font-semibold text-white shadow-xl shadow-indigo-600/20 transition hover:-translate-y-0.5 hover:bg-indigo-500">Explore My Projects <i data-lucide="arrow-up-right" class="h-5 w-5"></i></a>
+          <a href="#contact" class="inline-flex items-center justify-center gap-2 rounded-xl border border-slate-700 bg-slate-900/70 px-7 py-4 font-semibold text-slate-200 transition hover:border-slate-500 hover:bg-slate-800">Get in Touch <i data-lucide="mail" class="h-5 w-5"></i></a>
+        </div>
+        <div class="mt-14 flex flex-wrap items-center justify-center gap-x-7 gap-y-3 text-xs font-medium text-slate-500 sm:text-sm">
+          <span class="inline-flex items-center gap-2"><i data-lucide="map-pin" class="h-4 w-4 text-indigo-400"></i> Mansehra, KPK, Pakistan</span>
+          <span class="hidden h-1 w-1 rounded-full bg-slate-700 sm:block"></span>
+          <span class="inline-flex items-center gap-2"><i data-lucide="code-2" class="h-4 w-4 text-cyan-400"></i> Web & App Development</span>
+          <span class="hidden h-1 w-1 rounded-full bg-slate-700 sm:block"></span>
+          <span class="inline-flex items-center gap-2"><i data-lucide="brain-circuit" class="h-4 w-4 text-purple-400"></i> AI & Cybersecurity Learning</span>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="border-y border-slate-800/70 bg-slate-900/35 py-24">
+      <div class="mx-auto max-w-6xl px-6">
+        <div class="mb-14 text-center reveal">
+          <p class="mb-3 text-xs font-bold uppercase tracking-[.25em] text-indigo-400">A little introduction</p>
+          <h2 class="text-3xl font-extrabold text-white sm:text-4xl">About Me</h2>
+        </div>
+        <div class="grid items-center gap-12 lg:grid-cols-12">
+          <div class="reveal lg:col-span-5">
+            <div class="relative mx-auto max-w-md">
+              <div class="absolute -inset-1 rounded-3xl bg-gradient-to-br from-indigo-500/60 to-cyan-400/40 opacity-50 blur-lg"></div>
+              <div class="relative flex aspect-square flex-col items-center justify-center overflow-hidden rounded-3xl border border-slate-700 bg-[#111827] p-8 text-center">
+                <div class="mb-6 flex h-28 w-28 items-center justify-center rounded-3xl border border-indigo-400/25 bg-indigo-500/10">
+                  <span class="gradient-text text-5xl font-black">TW</span>
+                </div>
+                <p class="text-xl font-bold text-white">Tanoli Worker</p>
+                <p class="mt-2 text-sm text-slate-400">Student Developer · Pakistan</p>
+                <div class="mt-7 h-px w-2/3 bg-gradient-to-r from-transparent via-slate-600 to-transparent"></div>
+                <p class="mt-6 max-w-xs text-sm leading-6 text-slate-400">“Learn the fundamentals, build real things, and improve with every project.”</p>
+              </div>
+            </div>
+          </div>
+          <div class="space-y-6 reveal lg:col-span-7">
+            <h3 class="text-2xl font-bold leading-snug text-white sm:text-3xl">I learn technology by building things that solve real problems.</h3>
+            <p class="leading-8 text-slate-300">I'm currently a class 12 student with a strong interest in practical computer science. Alongside my studies, I work on websites, web applications, app concepts, APIs, and AI-based tools.</p>
+            <p class="leading-8 text-slate-400">My focus is hands-on development: understanding how a product works, connecting its frontend and backend, testing features, and improving the experience. I'm also building my foundations in artificial intelligence and cybersecurity.</p>
+            <div class="grid gap-3 pt-2 sm:grid-cols-2">
+              <div class="rounded-xl border border-slate-800 bg-slate-900/70 p-4"><i data-lucide="graduation-cap" class="mb-3 h-5 w-5 text-indigo-400"></i><p class="font-semibold text-slate-200">Class 12 Student</p><p class="mt-1 text-xs text-slate-500">Learning computer science</p></div>
+              <div class="rounded-xl border border-slate-800 bg-slate-900/70 p-4"><i data-lucide="laptop" class="mb-3 h-5 w-5 text-cyan-400"></i><p class="font-semibold text-slate-200">Project-Based Learning</p><p class="mt-1 text-xs text-slate-500">Practical software development</p></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="skills" class="py-24">
+      <div class="mx-auto max-w-6xl px-6">
+        <div class="mb-14 text-center reveal">
+          <p class="mb-3 text-xs font-bold uppercase tracking-[.25em] text-indigo-400">Tools & areas of practice</p>
+          <h2 class="text-3xl font-extrabold text-white sm:text-4xl">Skills & Technologies</h2>
+          <p class="mx-auto mt-4 max-w-xl text-sm leading-7 text-slate-400">A practical, growing toolkit. The areas below reflect technologies used in my projects and topics I'm actively learning.</p>
+        </div>
+        <div class="grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
+          <article class="card-hover reveal rounded-2xl border border-slate-800 bg-cardBg p-6">
+            <div class="mb-5 flex h-12 w-12 items-center justify-center rounded-xl bg-indigo-500/10 text-indigo-300"><i data-lucide="panels-top-left" class="h-6 w-6"></i></div>
+            <h3 class="mb-3 font-bold text-white">Web Development</h3><p class="text-sm leading-7 text-slate-400">HTML, CSS, JavaScript, responsive layouts, Tailwind CSS, and React-based interfaces.</p>
+          </article>
+          <article class="card-hover reveal rounded-2xl border border-slate-800 bg-cardBg p-6">
+            <div class="mb-5 flex h-12 w-12 items-center justify-center rounded-xl bg-cyan-500/10 text-cyan-300"><i data-lucide="cloud-cog" class="h-6 w-6"></i></div>
+            <h3 class="mb-3 font-bold text-white">Backend & APIs</h3><p class="text-sm leading-7 text-slate-400">Cloudflare Workers, REST API integration, server-side logic, and application workflows.</p>
+          </article>
+          <article class="card-hover reveal rounded-2xl border border-slate-800 bg-cardBg p-6">
+            <div class="mb-5 flex h-12 w-12 items-center justify-center rounded-xl bg-purple-500/10 text-purple-300"><i data-lucide="database" class="h-6 w-6"></i></div>
+            <h3 class="mb-3 font-bold text-white">Data & Authentication</h3><p class="text-sm leading-7 text-slate-400">Firebase Authentication, Firestore, user access flows, and data-driven features.</p>
+          </article>
+          <article class="card-hover reveal rounded-2xl border border-slate-800 bg-cardBg p-6">
+            <div class="mb-5 flex h-12 w-12 items-center justify-center rounded-xl bg-emerald-500/10 text-emerald-300"><i data-lucide="smartphone" class="h-6 w-6"></i></div>
+            <h3 class="mb-3 font-bold text-white">App Development</h3><p class="text-sm leading-7 text-slate-400">Android app project workflows, mobile UI, feature integration, and testing.</p>
+          </article>
+        </div>
+        <div class="mt-6 flex flex-wrap justify-center gap-2 reveal">
+          <span class="rounded-full border border-slate-800 bg-slate-900 px-4 py-2 text-xs text-slate-400">Git & GitHub</span>
+          <span class="rounded-full border border-slate-800 bg-slate-900 px-4 py-2 text-xs text-slate-400">TypeScript</span>
+          <span class="rounded-full border border-slate-800 bg-slate-900 px-4 py-2 text-xs text-slate-400">AI API Integration</span>
+          <span class="rounded-full border border-slate-800 bg-slate-900 px-4 py-2 text-xs text-slate-400">UI Implementation</span>
+          <span class="rounded-full border border-slate-800 bg-slate-900 px-4 py-2 text-xs text-slate-400">Cloudflare Deployment</span>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects" class="border-y border-slate-800/70 bg-slate-900/35 py-24">
+      <div class="mx-auto max-w-6xl px-6">
+        <div class="mb-14 text-center reveal">
+          <p class="mb-3 text-xs font-bold uppercase tracking-[.25em] text-indigo-400">Selected work</p>
+          <h2 class="text-3xl font-extrabold text-white sm:text-4xl">Projects I'm Building</h2>
+          <p class="mx-auto mt-4 max-w-xl text-sm leading-7 text-slate-400">Real project work and ongoing builds. Project status is shown honestly; links are included only where a live URL is available.</p>
+        </div>
+        <div class="grid gap-6 md:grid-cols-2">
+          <article class="card-hover reveal overflow-hidden rounded-2xl border border-slate-800 bg-cardBg">
+            <div class="flex h-44 items-center justify-center bg-gradient-to-br from-indigo-950 via-slate-900 to-cyan-950">
+              <div class="text-center"><i data-lucide="brain-circuit" class="mx-auto h-12 w-12 text-indigo-300"></i><p class="mt-3 text-lg font-bold tracking-wide text-white">TANOLI AI</p></div>
+            </div>
+            <div class="p-6">
+              <div class="mb-3 flex flex-wrap gap-2"><span class="rounded-md bg-indigo-500/15 px-2.5 py-1 text-xs font-semibold text-indigo-300">AI Application</span><span class="rounded-md bg-cyan-500/15 px-2.5 py-1 text-xs font-semibold text-cyan-300">Web API</span></div>
+              <h3 class="text-xl font-bold text-white">Tanoli AI</h3>
+              <p class="mt-3 text-sm leading-7 text-slate-400">An AI assistant project focused on a web-based experience, account authentication, chat synchronization, and AI API integration.</p>
+              <p class="mt-4 text-xs font-medium text-amber-300">Status: Ongoing development</p>
+            </div>
+          </article>
+          <article class="card-hover reveal overflow-hidden rounded-2xl border border-slate-800 bg-cardBg">
+            <div class="flex h-44 items-center justify-center bg-gradient-to-br from-cyan-950 via-slate-900 to-blue-950">
+              <div class="text-center"><i data-lucide="school" class="mx-auto h-12 w-12 text-cyan-300"></i><p class="mt-3 text-lg font-bold tracking-wide text-white">GHSS PHULRA</p></div>
+            </div>
+            <div class="p-6">
+              <div class="mb-3 flex flex-wrap gap-2"><span class="rounded-md bg-cyan-500/15 px-2.5 py-1 text-xs font-semibold text-cyan-300">School Website</span><span class="rounded-md bg-indigo-500/15 px-2.5 py-1 text-xs font-semibold text-indigo-300">Cloudflare</span></div>
+              <h3 class="text-xl font-bold text-white">GHSS Phulra Website</h3>
+              <p class="mt-3 text-sm leading-7 text-slate-400">A school website project with information pages, results, admissions-related content, and downloadable resources.</p>
+              <a class="mt-4 inline-flex items-center gap-2 text-sm font-semibold text-indigo-300 transition hover:text-indigo-200" href="https://ghssphulra.tanoliworker.workers.dev" target="_blank" rel="noopener noreferrer">Visit live website <i data-lucide="external-link" class="h-4 w-4"></i></a>
+            </div>
+          </article>
+          <article class="card-hover reveal overflow-hidden rounded-2xl border border-slate-800 bg-cardBg">
+            <div class="flex h-44 items-center justify-center bg-gradient-to-br from-violet-950 via-slate-900 to-indigo-950">
+              <div class="text-center"><i data-lucide="send" class="mx-auto h-12 w-12 text-violet-300"></i><p class="mt-3 text-lg font-bold tracking-wide text-white">SHARE TANOLI</p></div>
+            </div>
+            <div class="p-6">
+              <div class="mb-3 flex flex-wrap gap-2"><span class="rounded-md bg-violet-500/15 px-2.5 py-1 text-xs font-semibold text-violet-300">Android</span><span class="rounded-md bg-indigo-500/15 px-2.5 py-1 text-xs font-semibold text-indigo-300">File Transfer</span></div>
+              <h3 class="text-xl font-bold text-white">ShareTanoli</h3>
+              <p class="mt-3 text-sm leading-7 text-slate-400">A mobile file-transfer app project exploring device connection, pairing, and sending or receiving files between devices.</p>
+              <p class="mt-4 text-xs font-medium text-amber-300">Status: In development</p>
+            </div>
+          </article>
+          <article class="card-hover reveal overflow-hidden rounded-2xl border border-slate-800 bg-cardBg">
+            <div class="flex h-44 items-center justify-center bg-gradient-to-br from-emerald-950 via-slate-900 to-teal-950">
+              <div class="text-center"><i data-lucide="zap" class="mx-auto h-12 w-12 text-emerald-300"></i><p class="mt-3 text-lg font-bold tracking-wide text-white">BIJLICARE</p></div>
+            </div>
+            <div class="p-6">
+              <div class="mb-3 flex flex-wrap gap-2"><span class="rounded-md bg-emerald-500/15 px-2.5 py-1 text-xs font-semibold text-emerald-300">Academic Project</span><span class="rounded-md bg-cyan-500/15 px-2.5 py-1 text-xs font-semibold text-cyan-300">Cloud Backend</span></div>
+              <h3 class="text-xl font-bold text-white">BijliCare</h3>
+              <p class="mt-3 text-sm leading-7 text-slate-400">A collaborative academic app concept for submitting and managing electricity-related complaints, with a planned Cloudflare Worker and D1 backend.</p>
+              <p class="mt-4 text-xs font-medium text-slate-500">Collaborative project</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="learning" class="py-24">
+      <div class="mx-auto max-w-5xl px-6">
+        <div class="mb-12 text-center reveal">
+          <p class="mb-3 text-xs font-bold uppercase tracking-[.25em] text-indigo-400">Always improving</p>
+          <h2 class="text-3xl font-extrabold text-white sm:text-4xl">Currently Learning</h2>
+        </div>
+        <div class="grid gap-4 sm:grid-cols-3">
+          <div class="reveal rounded-2xl border border-slate-800 bg-cardBg p-6"><i data-lucide="shield-check" class="mb-4 h-7 w-7 text-indigo-300"></i><h3 class="font-bold text-white">Cybersecurity</h3><p class="mt-2 text-sm leading-7 text-slate-400">Learning security fundamentals, safe practices, and how to build more secure applications.</p></div>
+          <div class="reveal rounded-2xl border border-slate-800 bg-cardBg p-6"><i data-lucide="brain-circuit" class="mb-4 h-7 w-7 text-cyan-300"></i><h3 class="font-bold text-white">Artificial Intelligence</h3><p class="mt-2 text-sm leading-7 text-slate-400">Exploring AI concepts, model APIs, and useful AI-powered product experiences.</p></div>
+          <div class="reveal rounded-2xl border border-slate-800 bg-cardBg p-6"><i data-lucide="code-2" class="mb-4 h-7 w-7 text-purple-300"></i><h3 class="font-bold text-white">Software Engineering</h3><p class="mt-2 text-sm leading-7 text-slate-400">Improving programming fundamentals, architecture, debugging, testing, and deployment.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="border-t border-slate-800/70 bg-slate-900/35 py-24">
+      <div class="mx-auto max-w-4xl px-6 text-center">
+        <div class="reveal">
+          <p class="mb-3 text-xs font-bold uppercase tracking-[.25em] text-indigo-400">Have an idea?</p>
+          <h2 class="text-3xl font-extrabold text-white sm:text-5xl">Let's build something useful.</h2>
+          <p class="mx-auto mt-5 max-w-xl text-sm leading-7 text-slate-400">I'm interested in practical projects, learning opportunities, and collaborations. Contact details and social profile links can be added here once confirmed.</p>
+          <div class="mx-auto mt-9 max-w-xl rounded-2xl border border-slate-800 bg-cardBg p-6 text-left">
+            <p class="text-sm font-semibold text-slate-200">Tanoli Worker</p>
+            <p class="mt-1 text-sm text-slate-400">Mansehra, KPK, Pakistan</p>
+            <p class="mt-4 text-xs leading-6 text-slate-500">To make this section fully functional, add your preferred public email address, WhatsApp number, and GitHub profile URL. No unverified contact details have been published.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="border-t border-slate-900 bg-[#080c14] py-7">
+    <div class="mx-auto flex max-w-7xl flex-col items-center justify-between gap-3 px-6 text-center text-xs text-slate-500 sm:flex-row sm:text-left">
+      <p>© <span id="year"></span> Tanoli Worker. Built with curiosity and code.</p>
+      <p>Built by Tanoli Worker — Mansehra, KPK, Pakistan.</p>
+    </div>
+  </footer>
+
+</body>
+</html>
