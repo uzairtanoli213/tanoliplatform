@@ -13,7 +13,7 @@
   <script src="https://unpkg.com/lucide@latest"></script>
   <link rel="stylesheet" href="../style.css">
 </head>
-<body class="text-slate-100 font-sans antialiased">
+<body id="top" class="text-slate-100 font-sans antialiased">
   <header class="fixed inset-x-0 top-0 z-50 glass-nav border-b border-slate-800/80">
     <div class="mx-auto flex h-[76px] max-w-7xl items-center justify-between px-5 sm:px-7">
       <a href="../index.html" class="text-lg font-extrabold tracking-[.12em] gradient-text">TANOLI WORKER<span class="text-indigo-400">.</span></a>
@@ -44,28 +44,63 @@
         </div>
 
         <div class="grid gap-6 md:grid-cols-2">
-          <article class="card-hover reveal rounded-2xl border border-slate-800 bg-cardBg p-6">
-            <p class="text-xs font-semibold uppercase tracking-wider text-indigo-300">Sample article · Web development</p>
-            <h2 class="mt-4 text-2xl font-bold text-white">Building a Portfolio with Plain HTML, CSS, and JavaScript</h2>
-            <p class="mt-3 text-sm leading-7 text-slate-400">A simple way to organize a static portfolio into a home page, writing section, and project case studies without adding a backend.</p>
-            <a class="mt-6 inline-flex items-center gap-2 text-sm font-semibold text-indigo-300 hover:text-indigo-200" href="posts/building-a-static-portfolio/index.html">Read sample post <i data-lucide="arrow-right" class="h-4 w-4"></i></a>
+          <article class="post-card card-hover reveal overflow-hidden rounded-2xl border border-slate-800 bg-cardBg">
+            <div class="post-cover post-cover--portfolio" aria-hidden="true">
+              <span class="post-cover__number">01 / BUILD</span>
+              <i data-lucide="panels-top-left"></i>
+            </div>
+            <div class="p-6">
+              <p class="post-card__category text-xs font-semibold uppercase tracking-wider">Sample article · Web development</p>
+              <h2 class="mt-4 text-2xl font-bold text-white">Building a Portfolio with Plain HTML, CSS, and JavaScript</h2>
+              <p class="mt-3 text-sm leading-7 text-slate-400">A simple way to organize a static portfolio into a home page, writing section, and project case studies without adding a backend.</p>
+              <a class="mt-6 inline-flex items-center gap-2 text-sm font-semibold text-indigo-300 hover:text-indigo-200" href="posts/building-a-static-portfolio/index.html">Read sample post <i data-lucide="arrow-right" class="h-4 w-4"></i></a>
+            </div>
           </article>
 
-          <article class="card-hover reveal rounded-2xl border border-slate-800 bg-cardBg p-6">
-            <p class="text-xs font-semibold uppercase tracking-wider text-cyan-300">Sample article · Learning</p>
-            <h2 class="mt-4 text-2xl font-bold text-white">Learning by Finishing Small Projects</h2>
-            <p class="mt-3 text-sm leading-7 text-slate-400">A practical routine for turning a small idea into a finished project: define the goal, build one feature at a time, and write down what you learned.</p>
-            <a class="mt-6 inline-flex items-center gap-2 text-sm font-semibold text-indigo-300 hover:text-indigo-200" href="posts/learning-through-small-projects/index.html">Read sample post <i data-lucide="arrow-right" class="h-4 w-4"></i></a>
+          <article class="post-card card-hover reveal overflow-hidden rounded-2xl border border-slate-800 bg-cardBg">
+            <div class="post-cover post-cover--learning" aria-hidden="true">
+              <span class="post-cover__number">02 / LEARN</span>
+              <i data-lucide="lightbulb"></i>
+            </div>
+            <div class="p-6">
+              <p class="post-card__category text-xs font-semibold uppercase tracking-wider">Sample article · Learning</p>
+              <h2 class="mt-4 text-2xl font-bold text-white">Learning by Finishing Small Projects</h2>
+              <p class="mt-3 text-sm leading-7 text-slate-400">A practical routine for turning a small idea into a finished project: define the goal, build one feature at a time, and write down what you learned.</p>
+              <a class="mt-6 inline-flex items-center gap-2 text-sm font-semibold text-indigo-300 hover:text-indigo-200" href="posts/learning-through-small-projects/index.html">Read sample post <i data-lucide="arrow-right" class="h-4 w-4"></i></a>
+            </div>
           </article>
         </div>
       </div>
     </section>
   </main>
 
-  <footer class="border-t border-slate-900 bg-[#080c14] py-7">
-    <div class="mx-auto flex max-w-7xl flex-col items-center justify-between gap-3 px-6 text-center text-xs text-slate-500 sm:flex-row sm:text-left">
-      <p>© <span id="year"></span> Tanoli Worker. Built with curiosity and code.</p>
-      <a class="hover:text-indigo-300" href="../index.html">Back to portfolio</a>
+  <footer class="site-footer">
+    <div class="mx-auto max-w-7xl px-6 py-12 sm:py-14">
+      <div class="grid gap-10 sm:grid-cols-2 lg:grid-cols-4">
+        <div class="lg:col-span-2">
+          <a href="../index.html" class="inline-flex text-lg font-extrabold tracking-[.12em] gradient-text">TANOLI WORKER<span class="text-indigo-400">.</span></a>
+          <p class="mt-4 max-w-md text-sm leading-7 text-slate-400">Student developer building practical web applications and learning by creating real projects.</p>
+          <p class="mt-5 inline-flex items-center gap-2 text-sm text-slate-500"><i data-lucide="map-pin" class="h-4 w-4 text-indigo-400"></i>Mansehra, KPK, Pakistan</p>
+        </div>
+        <nav aria-label="Footer navigation">
+          <h2 class="text-sm font-bold uppercase tracking-wider text-white">Explore</h2>
+          <ul class="mt-4 space-y-3 text-sm text-slate-400">
+            <li><a class="transition hover:text-indigo-300" href="../index.html#projects">Projects</a></li>
+            <li><a class="transition hover:text-indigo-300" href="index.html">Blog</a></li>
+            <li><a class="transition hover:text-indigo-300" href="../case-studies/index.html">Case Studies</a></li>
+            <li><a class="transition hover:text-indigo-300" href="../index.html#about">About</a></li>
+          </ul>
+        </nav>
+        <div>
+          <h2 class="text-sm font-bold uppercase tracking-wider text-white">Get in touch</h2>
+          <p class="mt-4 text-sm leading-7 text-slate-400">Have a project idea or want to collaborate? Visit the contact section.</p>
+          <a class="footer-cta mt-5 inline-flex items-center gap-2 rounded-xl border px-4 py-2.5 text-sm font-semibold transition" href="../index.html#contact">Let's connect <i data-lucide="arrow-up-right" class="h-4 w-4"></i></a>
+        </div>
+      </div>
+      <div class="mt-10 flex flex-col gap-3 border-t border-slate-800/80 pt-5 text-xs text-slate-500 sm:flex-row sm:items-center sm:justify-between">
+        <p>© <span id="year"></span> Tanoli Worker. Built with curiosity and code.</p>
+        <a class="inline-flex items-center gap-2 transition hover:text-indigo-300" href="#top">Back to top <i data-lucide="arrow-up" class="h-3.5 w-3.5"></i></a>
+      </div>
     </div>
   </footer>
 </body>

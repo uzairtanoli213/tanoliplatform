@@ -5,8 +5,8 @@ tailwind.config = {
       colors: {
         darkBg: '#0b0f19',
         cardBg: '#111827',
-        accent: '#6366f1',
-        accentHover: '#4f46e5'
+        accent: '#f2ad8d',
+        accentHover: '#df8d89'
       },
       fontFamily: {
         sans: ['Inter', 'sans-serif']
